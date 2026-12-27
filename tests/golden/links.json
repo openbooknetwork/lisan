@@ -1,0 +1,2971 @@
+{
+ "pairs": [
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "Ils prennent [Longwy](@valmy-longwy) et [Verdun](@valmy-verdun) par l’[Argonne](@argonne).",
+   "lang": "fr",
+   "looseLinks": [
+    {
+     "raw": "[Longwy](@valmy-longwy)",
+     "text": "Longwy",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Verdun](@valmy-verdun)",
+     "text": "Verdun",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Argonne](@argonne)",
+     "text": "Argonne",
+     "id": "@argonne",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "Ils prennent [Longwy](@valmy-longwy) et [Verdun](@valmy-verdun) par l’Argonne.",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[Argonne](@argonne)"
+     }
+    ],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@argonne",
+      "text": "[Argonne](@argonne)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Ils prennent [Longwy](@valmy-longwy) et [Verdun](@valmy-verdun) par l’Argonne.",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[Argonne](@argonne)"
+     }
+    ]
+   },
+   "said": [
+    "removed invented link [Argonne](@argonne)"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "[布伦瑞克](@id)的军队占领[隆维](@valmy-longwy)和[凡尔登](@valmy-verdun)。",
+   "lang": "zh-CN",
+   "looseLinks": [
+    {
+     "raw": "[布伦瑞克](@id)",
+     "text": "布伦瑞克",
+     "id": "@id",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[隆维](@valmy-longwy)",
+     "text": "隆维",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[凡尔登](@valmy-verdun)",
+     "text": "凡尔登",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "布伦瑞克的军队占领[隆维](@valmy-longwy)和[凡尔登](@valmy-verdun)。",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[布伦瑞克](@id)"
+     }
+    ],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@id",
+      "text": "[布伦瑞克](@id)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "布伦瑞克的军队占领[隆维](@valmy-longwy)和[凡尔登](@valmy-verdun)。",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[布伦瑞克](@id)"
+     }
+    ]
+   },
+   "said": [
+    "removed invented link [布伦瑞克](@id)"
+   ]
+  },
+  {
+   "english": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "dianggap sebagai yang terbaik di [Eropa](@).",
+   "lang": "id",
+   "looseLinks": [
+    {
+     "raw": "[Eropa](@)",
+     "text": "Eropa",
+     "id": "@",
+     "whole": true,
+     "strict": false
+    }
+   ],
+   "settle": {
+    "text": "dianggap sebagai yang terbaik di Eropa.",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[Eropa](@)"
+     }
+    ],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@",
+      "text": "[Eropa](@)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "dianggap sebagai yang terbaik di Eropa.",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[Eropa](@)"
+     }
+    ]
+   },
+   "said": [
+    "removed invented link [Eropa](@)"
+   ]
+  },
+  {
+   "english": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "mit der [Armée du Centre](@valmy-dumouriez-77b2a3) von Metz",
+   "lang": "de",
+   "looseLinks": [
+    {
+     "raw": "[Armée du Centre](@valmy-dumouriez-77b2a3)",
+     "text": "Armée du Centre",
+     "id": "@valmy-dumouriez-77b2a3",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "mit der Armée du Centre von Metz",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[Armée du Centre](@valmy-dumouriez-77b2a3)"
+     }
+    ],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@valmy-dumouriez-77b2a3",
+      "text": "[Armée du Centre](@valmy-dumouriez-77b2a3)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "mit der Armée du Centre von Metz",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[Armée du Centre](@valmy-dumouriez-77b2a3)"
+     }
+    ]
+   },
+   "said": [
+    "removed invented link [Armée du Centre](@valmy-dumouriez-77b2a3)"
+   ]
+  },
+  {
+   "english": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "la migliore d’[Europa](@valmy-longwy).",
+   "lang": "it",
+   "looseLinks": [
+    {
+     "raw": "[Europa](@valmy-longwy)",
+     "text": "Europa",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "la migliore d’Europa.",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[Europa](@valmy-longwy)"
+     }
+    ],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@valmy-longwy",
+      "text": "[Europa](@valmy-longwy)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "la migliore d’Europa.",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[Europa](@valmy-longwy)"
+     }
+    ]
+   },
+   "said": [
+    "removed invented link [Europa](@valmy-longwy)"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "আক্রমণকারীরা [লংউই](@valmy-longwy) এবং [ভারদুন](@valmy-verdুন) দখল করে।",
+   "lang": "bn",
+   "looseLinks": [
+    {
+     "raw": "[লংউই](@valmy-longwy)",
+     "text": "লংউই",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[ভারদুন](@valmy-verdুন)",
+     "text": "ভারদুন",
+     "id": "@valmy-verdুন",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "আক্রমণকারীরা [লংউই](@valmy-longwy) এবং ভারদুন দখল করে।",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[ভারদুন](@valmy-verdুন)"
+     }
+    ],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-verdun"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-verdun"
+     },
+     {
+      "kind": "invented",
+      "id": "@valmy-verdুন",
+      "text": "[ভারদুন](@valmy-verdুন)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "আক্রমণকারীরা [লংউই](@valmy-longwy) এবং ভারদুন দখল করে।",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[ভারদুন](@valmy-verdুন)"
+     }
+    ]
+   },
+   "said": [
+    "link dropped: @valmy-verdun",
+    "removed invented link [ভারদুন](@valmy-verdুন)"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "из [армии Конде](@valmy-longwy). Захватчики берут [Лонгви](@valmy-longwy) и [Верден](@valmy-verdun).",
+   "lang": "ru",
+   "looseLinks": [
+    {
+     "raw": "[армии Конде](@valmy-longwy)",
+     "text": "армии Конде",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Лонгви](@valmy-longwy)",
+     "text": "Лонгви",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Верден](@valmy-verdun)",
+     "text": "Верден",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "из [армии Конде](@valmy-longwy). Захватчики берут [Лонгви](@valmy-longwy) и [Верден](@valmy-verdun).",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@valmy-longwy"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@valmy-longwy"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "из [армии Конде](@valmy-longwy). Захватчики берут [Лонгви](@valmy-longwy) и [Верден](@valmy-verdun).",
+    "repairs": []
+   },
+   "said": [
+    "link repeated: @valmy-longwy"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "[Армії Конде](@valmy-longwy) [Лонгві](@valmy-longwy) [Верден](@valmy-verdun) [Аргонн](@valmy-longwy)",
+   "lang": "uk",
+   "looseLinks": [
+    {
+     "raw": "[Армії Конде](@valmy-longwy)",
+     "text": "Армії Конде",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Лонгві](@valmy-longwy)",
+     "text": "Лонгві",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Верден](@valmy-verdun)",
+     "text": "Верден",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Аргонн](@valmy-longwy)",
+     "text": "Аргонн",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[Армії Конде](@valmy-longwy) [Лонгві](@valmy-longwy) [Верден](@valmy-verdun) [Аргонн](@valmy-longwy)",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@valmy-longwy"
+     },
+     {
+      "kind": "repeated",
+      "id": "@valmy-longwy"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@valmy-longwy"
+     },
+     {
+      "kind": "repeated",
+      "id": "@valmy-longwy"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[Армії Конде](@valmy-longwy) [Лонгві](@valmy-longwy) [Верден](@valmy-verdun) [Аргонн](@valmy-longwy)",
+    "repairs": []
+   },
+   "said": [
+    "link repeated: @valmy-longwy",
+    "link repeated: @valmy-longwy"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "[Longwy’yi](@valmy-longwy) ve [Verdun’u](@valmy-verdun) alır. [Verdun](@valmy-verdun)’un düşüşü",
+   "lang": "tr",
+   "looseLinks": [
+    {
+     "raw": "[Longwy’yi](@valmy-longwy)",
+     "text": "Longwy’yi",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Verdun’u](@valmy-verdun)",
+     "text": "Verdun’u",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Verdun](@valmy-verdun)",
+     "text": "Verdun",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[Longwy’yi](@valmy-longwy) ve [Verdun’u](@valmy-verdun) alır. [Verdun](@valmy-verdun)’un düşüşü",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@valmy-verdun"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@valmy-verdun"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[Longwy’yi](@valmy-longwy) ve [Verdun’u](@valmy-verdun) alır. [Verdun](@valmy-verdun)’un düşüşü",
+    "repairs": []
+   },
+   "said": [
+    "link repeated: @valmy-verdun"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "берут [Лонгви](@valmy-longwy) и [Верден](@valmy-verdun). Падение [Верден](@valmy-verdun)",
+   "lang": "ru",
+   "looseLinks": [
+    {
+     "raw": "[Лонгви](@valmy-longwy)",
+     "text": "Лонгви",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Верден](@valmy-verdun)",
+     "text": "Верден",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Верден](@valmy-verdun)",
+     "text": "Верден",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "берут [Лонгви](@valmy-longwy) и [Верден](@valmy-verdun). Падение [Верден](@valmy-verdun)",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@valmy-verdun"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@valmy-verdun"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "берут [Лонгви](@valmy-longwy) и [Верден](@valmy-verdun). Падение [Верден](@valmy-verdun)",
+    "repairs": []
+   },
+   "said": [
+    "link repeated: @valmy-verdun"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "침략자들은 8월 23일 롱위를 점령하고 9월 2일 베르됭을 점령한다.",
+   "lang": "ko",
+   "looseLinks": [],
+   "settle": {
+    "text": "침략자들은 8월 23일 롱위를 점령하고 9월 2일 베르됭을 점령한다.",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     },
+     {
+      "kind": "dropped",
+      "id": "@valmy-verdun"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     },
+     {
+      "kind": "dropped",
+      "id": "@valmy-verdun"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "침략자들은 8월 23일 롱위를 점령하고 9월 2일 베르됭을 점령한다.",
+    "repairs": []
+   },
+   "said": [
+    "link dropped: @valmy-longwy",
+    "link dropped: @valmy-verdun"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "আক্রমণকারীরা ২৩ আগস্ট [লংউই](@valmy-longwy) ও ২২ সেপ্টেম্বর ভার্দুনকে গ্রহণ করে",
+   "lang": "bn",
+   "looseLinks": [
+    {
+     "raw": "[লংউই](@valmy-longwy)",
+     "text": "লংউই",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "আক্রমণকারীরা ২৩ আগস্ট [লংউই](@valmy-longwy) ও ২২ সেপ্টেম্বর ভার্দুনকে গ্রহণ করে",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-verdun"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-verdun"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "আক্রমণকারীরা ২৩ আগস্ট [লংউই](@valmy-longwy) ও ২২ সেপ্টেম্বর ভার্দুনকে গ্রহণ করে",
+    "repairs": []
+   },
+   "said": [
+    "link dropped: @valmy-verdun"
+   ]
+  },
+  {
+   "english": "From [Paris](@x) to Lyon and back to [Paris](@x).",
+   "answer": "De [Paris](@x) à Lyon et retour à Paris.",
+   "lang": "fr",
+   "looseLinks": [
+    {
+     "raw": "[Paris](@x)",
+     "text": "Paris",
+     "id": "@x",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "De [Paris](@x) à Lyon et retour à Paris.",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@x"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@x"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "De [Paris](@x) à Lyon et retour à Paris.",
+    "repairs": []
+   },
+   "said": [
+    "link dropped: @x"
+   ]
+  },
+  {
+   "english": "From [Paris](@x) to Lyon and back to [Paris](@x).",
+   "answer": "De Paris à Lyon et retour à Paris.",
+   "lang": "fr",
+   "looseLinks": [],
+   "settle": {
+    "text": "De Paris à Lyon et retour à Paris.",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@x"
+     },
+     {
+      "kind": "dropped",
+      "id": "@x"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@x"
+     },
+     {
+      "kind": "dropped",
+      "id": "@x"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "De Paris à Lyon et retour à Paris.",
+    "repairs": []
+   },
+   "said": [
+    "link dropped: @x",
+    "link dropped: @x"
+   ]
+  },
+  {
+   "english": "From [Paris](@x) to Lyon and back to [Paris](@x).",
+   "answer": "[Paris](@x), [Paris](@x), [Paris](@x).",
+   "lang": "fr",
+   "looseLinks": [
+    {
+     "raw": "[Paris](@x)",
+     "text": "Paris",
+     "id": "@x",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Paris](@x)",
+     "text": "Paris",
+     "id": "@x",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Paris](@x)",
+     "text": "Paris",
+     "id": "@x",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[Paris](@x), [Paris](@x), [Paris](@x).",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@x"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@x"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[Paris](@x), [Paris](@x), [Paris](@x).",
+    "repairs": []
+   },
+   "said": [
+    "link repeated: @x"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "берут [Лонгви](@valmy-longwy) и [Верден](@valmy-verdun) и движутся к [Парижу] через перевалы",
+   "lang": "ru",
+   "looseLinks": [
+    {
+     "raw": "[Лонгви](@valmy-longwy)",
+     "text": "Лонгви",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Верден](@valmy-verdun)",
+     "text": "Верден",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "берут [Лонгви](@valmy-longwy) и [Верден](@valmy-verdun) и движутся к [Парижу] через перевалы",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "[Парижу]"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "[Парижу]"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "берут [Лонгви](@valmy-longwy) и [Верден](@valmy-verdun) и движутся к [Парижу] через перевалы",
+    "repairs": []
+   },
+   "said": [
+    "link malformed: [Парижу]"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "[Longwy] (@valmy-longwy) と［ヴェルダン］（@valmy-verdun）",
+   "lang": "ja",
+   "looseLinks": [
+    {
+     "raw": "[Longwy] (@valmy-longwy)",
+     "text": "Longwy",
+     "id": "@valmy-longwy",
+     "whole": false,
+     "strict": false
+    },
+    {
+     "raw": "［ヴェルダン］（@valmy-verdun）",
+     "text": "ヴェルダン",
+     "id": "@valmy-verdun",
+     "whole": false,
+     "strict": false
+    }
+   ],
+   "settle": {
+    "text": "[Longwy] (@valmy-longwy) と［ヴェルダン］（@valmy-verdun）",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "[Longwy] (@valmy-longwy)"
+     },
+     {
+      "kind": "malformed",
+      "text": "［ヴェルダン］（@valmy-verdun）"
+     }
+    ],
+    "notes": [
+     {
+      "kind": "latin",
+      "id": "@valmy-longwy",
+      "text": "[Longwy] (@valmy-longwy)"
+     }
+    ]
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "[Longwy] (@valmy-longwy)"
+     },
+     {
+      "kind": "malformed",
+      "text": "［ヴェルダン］（@valmy-verdun）"
+     }
+    ],
+    "notes": [
+     {
+      "kind": "latin",
+      "id": "@valmy-longwy",
+      "text": "[Longwy] (@valmy-longwy)"
+     }
+    ]
+   },
+   "repairLinks": {
+    "text": "[Longwy] (@valmy-longwy) と［ヴェルダン］（@valmy-verdun）",
+    "repairs": []
+   },
+   "said": [
+    "link malformed: [Longwy] (@valmy-longwy)",
+    "link malformed: ［ヴェルダン］（@valmy-verdun）",
+    "link text in Latin letters: [Longwy] (@valmy-longwy)"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "Longwy(@valmy-longwy) and [Verdun](@valmy-verdun)",
+   "lang": "de",
+   "looseLinks": [
+    {
+     "raw": "[Verdun](@valmy-verdun)",
+     "text": "Verdun",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "Longwy(@valmy-longwy) and [Verdun](@valmy-verdun)",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     },
+     {
+      "kind": "malformed",
+      "text": "(@valmy-longwy)"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     },
+     {
+      "kind": "malformed",
+      "text": "(@valmy-longwy)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Longwy(@valmy-longwy) and [Verdun](@valmy-verdun)",
+    "repairs": []
+   },
+   "said": [
+    "link dropped: @valmy-longwy",
+    "link malformed: (@valmy-longwy)"
+   ]
+  },
+  {
+   "english": "[b](@x)",
+   "answer": "[a [b](@x)",
+   "lang": null,
+   "looseLinks": [
+    {
+     "raw": "[b](@x)",
+     "text": "b",
+     "id": "@x",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[a [b](@x)",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "["
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "["
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[a [b](@x)",
+    "repairs": []
+   },
+   "said": [
+    "link malformed: ["
+   ]
+  },
+  {
+   "english": "[b](@x)",
+   "answer": "[](@x)",
+   "lang": null,
+   "looseLinks": [
+    {
+     "raw": "[](@x)",
+     "text": "",
+     "id": "@x",
+     "whole": false,
+     "strict": false
+    }
+   ],
+   "settle": {
+    "text": "[](@x)",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "[](@x)"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "[](@x)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[](@x)",
+    "repairs": []
+   },
+   "said": [
+    "link malformed: [](@x)"
+   ]
+  },
+  {
+   "english": "A [sic] word and [b](@x).",
+   "answer": "Un mot [sic] et [b](@x).",
+   "lang": "fr",
+   "looseLinks": [
+    {
+     "raw": "[b](@x)",
+     "text": "b",
+     "id": "@x",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "Un mot [sic] et [b](@x).",
+    "repairs": [],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Un mot [sic] et [b](@x).",
+    "repairs": []
+   },
+   "said": []
+  },
+  {
+   "english": "The judge of [b](@x).",
+   "answer": "[b](@x) [kadısı](#kadi).",
+   "lang": "tr",
+   "looseLinks": [
+    {
+     "raw": "[b](@x)",
+     "text": "b",
+     "id": "@x",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[b](@x) [kadısı](#kadi).",
+    "repairs": [],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[b](@x) [kadısı](#kadi).",
+    "repairs": []
+   },
+   "said": []
+  },
+  {
+   "english": "The [judge](#kadi) of [b](@x).",
+   "answer": "[b](@x) kadısı.",
+   "lang": "tr",
+   "looseLinks": [
+    {
+     "raw": "[b](@x)",
+     "text": "b",
+     "id": "@x",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[b](@x) kadısı.",
+    "repairs": [],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[b](@x) kadısı.",
+    "repairs": []
+   },
+   "said": []
+  },
+  {
+   "english": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "Kellermann marcha con el Ejército del Centro desde Metz.\n\n@image \n\nSe corrige a: \nKellermann marcha",
+   "lang": "es",
+   "looseLinks": [],
+   "settle": {
+    "text": "Kellermann marcha con el Ejército del Centro desde Metz.\n\n@image \n\nSe corrige a: \nKellermann marcha",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "split",
+      "text": "3 blocks for 1"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "split",
+      "text": "3 blocks for 1"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Kellermann marcha con el Ejército del Centro desde Metz.\n\n@image \n\nSe corrige a: \nKellermann marcha",
+    "repairs": []
+   },
+   "said": [
+    "block split: 3 blocks for 1"
+   ]
+  },
+  {
+   "english": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "دوموریه برنامه‌اش را رها می‌کند.  \n  \nکلرمان ارتش مرکز را از متس به راه می‌اندازد.",
+   "lang": "fa",
+   "looseLinks": [],
+   "settle": {
+    "text": "دوموریه برنامه‌اش را رها می‌کند.  \n  \nکلرمان ارتش مرکز را از متس به راه می‌اندازد.",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "split",
+      "text": "2 blocks for 1"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "split",
+      "text": "2 blocks for 1"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "دوموریه برنامه‌اش را رها می‌کند.  \n  \nکلرمان ارتش مرکز را از متس به راه می‌اندازد.",
+    "repairs": []
+   },
+   "said": [
+    "block split: 2 blocks for 1"
+   ]
+  },
+  {
+   "english": "@image valmy-vernet-751360",
+   "answer": "@image valmy-vernet-751360",
+   "lang": null,
+   "looseLinks": [],
+   "settle": {
+    "text": "@image valmy-vernet-751360",
+    "repairs": [],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "@image valmy-vernet-751360",
+    "repairs": []
+   },
+   "said": []
+  },
+  {
+   "english": "@image a-1",
+   "answer": "[x](@a-1)",
+   "lang": null,
+   "looseLinks": [
+    {
+     "raw": "[x](@a-1)",
+     "text": "x",
+     "id": "@a-1",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[x](@a-1)",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "[x](@a-1)"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "[x](@a-1)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "x",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[x](@a-1)"
+     }
+    ]
+   },
+   "said": [
+    "link malformed: [x](@a-1)"
+   ]
+  },
+  {
+   "english": "@image a-1",
+   "answer": "  @image a-1 ",
+   "lang": null,
+   "looseLinks": [],
+   "settle": {
+    "text": "  @image a-1 ",
+    "repairs": [],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "  @image a-1 ",
+    "repairs": []
+   },
+   "said": []
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "侵略軍は8月23日に[Longwy](@valmy-longwy)を、9月2日に[Verdun](@valmy-verdun)を占領し",
+   "lang": "ja",
+   "looseLinks": [
+    {
+     "raw": "[Longwy](@valmy-longwy)",
+     "text": "Longwy",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Verdun](@valmy-verdun)",
+     "text": "Verdun",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "侵略軍は8月23日に[Longwy](@valmy-longwy)を、9月2日に[Verdun](@valmy-verdun)を占領し",
+    "repairs": [],
+    "faults": [],
+    "notes": [
+     {
+      "kind": "latin",
+      "id": "@valmy-longwy",
+      "text": "[Longwy](@valmy-longwy)"
+     },
+     {
+      "kind": "latin",
+      "id": "@valmy-verdun",
+      "text": "[Verdun](@valmy-verdun)"
+     }
+    ]
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": [
+     {
+      "kind": "latin",
+      "id": "@valmy-longwy",
+      "text": "[Longwy](@valmy-longwy)"
+     },
+     {
+      "kind": "latin",
+      "id": "@valmy-verdun",
+      "text": "[Verdun](@valmy-verdun)"
+     }
+    ]
+   },
+   "repairLinks": {
+    "text": "侵略軍は8月23日に[Longwy](@valmy-longwy)を、9月2日に[Verdun](@valmy-verdun)を占領し",
+    "repairs": []
+   },
+   "said": [
+    "link text in Latin letters: [Longwy](@valmy-longwy)",
+    "link text in Latin letters: [Verdun](@valmy-verdun)"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "Sie nehmen [Longwy](@valmy-longwy) und [Verdun](@valmy-verdun).",
+   "lang": "de",
+   "looseLinks": [
+    {
+     "raw": "[Longwy](@valmy-longwy)",
+     "text": "Longwy",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Verdun](@valmy-verdun)",
+     "text": "Verdun",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "Sie nehmen [Longwy](@valmy-longwy) und [Verdun](@valmy-verdun).",
+    "repairs": [],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Sie nehmen [Longwy](@valmy-longwy) und [Verdun](@valmy-verdun).",
+    "repairs": []
+   },
+   "said": []
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "[ロンウィ](@valmy-longwy)と[ヴェルダン](@valmy-verdun)",
+   "lang": "ja",
+   "looseLinks": [
+    {
+     "raw": "[ロンウィ](@valmy-longwy)",
+     "text": "ロンウィ",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[ヴェルダン](@valmy-verdun)",
+     "text": "ヴェルダン",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[ロンウィ](@valmy-longwy)と[ヴェルダン](@valmy-verdun)",
+    "repairs": [],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[ロンウィ](@valmy-longwy)と[ヴェルダン](@valmy-verdun)",
+    "repairs": []
+   },
+   "said": []
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "[Longwy 1792](@valmy-longwy) и [Верден](@valmy-verdun)",
+   "lang": "ru",
+   "looseLinks": [
+    {
+     "raw": "[Longwy 1792](@valmy-longwy)",
+     "text": "Longwy 1792",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Верден](@valmy-verdun)",
+     "text": "Верден",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[Longwy 1792](@valmy-longwy) и [Верден](@valmy-verdun)",
+    "repairs": [],
+    "faults": [],
+    "notes": [
+     {
+      "kind": "latin",
+      "id": "@valmy-longwy",
+      "text": "[Longwy 1792](@valmy-longwy)"
+     }
+    ]
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": [
+     {
+      "kind": "latin",
+      "id": "@valmy-longwy",
+      "text": "[Longwy 1792](@valmy-longwy)"
+     }
+    ]
+   },
+   "repairLinks": {
+    "text": "[Longwy 1792](@valmy-longwy) и [Верден](@valmy-verdun)",
+    "repairs": []
+   },
+   "said": [
+    "link text in Latin letters: [Longwy 1792](@valmy-longwy)"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "[1792](@valmy-longwy) и [Verdun-Верден](@valmy-verdun)",
+   "lang": "ru",
+   "looseLinks": [
+    {
+     "raw": "[1792](@valmy-longwy)",
+     "text": "1792",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Verdun-Верден](@valmy-verdun)",
+     "text": "Verdun-Верден",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[1792](@valmy-longwy) и [Verdun-Верден](@valmy-verdun)",
+    "repairs": [],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[1792](@valmy-longwy) и [Verdun-Верден](@valmy-verdun)",
+    "repairs": []
+   },
+   "said": []
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "[Longwy](@valmy-longwy), [Verdun](@valmy-verdun), [Argonne](@argonne)",
+   "lang": null,
+   "looseLinks": [
+    {
+     "raw": "[Longwy](@valmy-longwy)",
+     "text": "Longwy",
+     "id": "@valmy-longwy",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Verdun](@valmy-verdun)",
+     "text": "Verdun",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[Argonne](@argonne)",
+     "text": "Argonne",
+     "id": "@argonne",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[Longwy](@valmy-longwy), [Verdun](@valmy-verdun), Argonne",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[Argonne](@argonne)"
+     }
+    ],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@argonne",
+      "text": "[Argonne](@argonne)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[Longwy](@valmy-longwy), [Verdun](@valmy-verdun), Argonne",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[Argonne](@argonne)"
+     }
+    ]
+   },
+   "said": [
+    "removed invented link [Argonne](@argonne)"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "Tomam Longwy e [Verdun](@valmy-verdun).",
+   "lang": "pt",
+   "looseLinks": [
+    {
+     "raw": "[Verdun](@valmy-verdun)",
+     "text": "Verdun",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "Tomam Longwy e [Verdun](@valmy-verdun).",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Tomam Longwy e [Verdun](@valmy-verdun).",
+    "repairs": []
+   },
+   "said": [
+    "link dropped: @valmy-longwy"
+   ]
+  },
+  {
+   "english": "They take [the [old] fort](@fort) at dawn.",
+   "answer": "Tomam [o forte](@fort) ao amanhecer.",
+   "lang": "pt",
+   "looseLinks": [
+    {
+     "raw": "[o forte](@fort)",
+     "text": "o forte",
+     "id": "@fort",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "Tomam [o forte](@fort) ao amanhecer.",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@fort",
+      "text": "[o forte](@fort)"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@fort",
+      "text": "[o forte](@fort)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Tomam [o forte](@fort) ao amanhecer.",
+    "repairs": []
+   },
+   "said": [
+    "link invented: [o forte](@fort)"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "Ils prennent [Longwy](@valmy-longwy et puis [Verdun](@valmy-verdun).",
+   "lang": "fr",
+   "looseLinks": [
+    {
+     "raw": "[Verdun](@valmy-verdun)",
+     "text": "Verdun",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "Ils prennent [Longwy](@valmy-longwy et puis [Verdun](@valmy-verdun).",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     },
+     {
+      "kind": "malformed",
+      "text": "(@valmy-longwy"
+     },
+     {
+      "kind": "malformed",
+      "text": "[Longwy]"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     },
+     {
+      "kind": "malformed",
+      "text": "(@valmy-longwy"
+     },
+     {
+      "kind": "malformed",
+      "text": "[Longwy]"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Ils prennent [Longwy](@valmy-longwy et puis [Verdun](@valmy-verdun).",
+    "repairs": []
+   },
+   "said": [
+    "link dropped: @valmy-longwy",
+    "link malformed: (@valmy-longwy",
+    "link malformed: [Longwy]"
+   ]
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "answer": "[Longwy](@valmy-longwy [Verdun](@valmy-verdun)",
+   "lang": null,
+   "looseLinks": [
+    {
+     "raw": "[Verdun](@valmy-verdun)",
+     "text": "Verdun",
+     "id": "@valmy-verdun",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[Longwy](@valmy-longwy [Verdun](@valmy-verdun)",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     },
+     {
+      "kind": "malformed",
+      "text": "(@valmy-longwy"
+     },
+     {
+      "kind": "malformed",
+      "text": "[Longwy]"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     },
+     {
+      "kind": "malformed",
+      "text": "(@valmy-longwy"
+     },
+     {
+      "kind": "malformed",
+      "text": "[Longwy]"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[Longwy](@valmy-longwy [Verdun](@valmy-verdun)",
+    "repairs": []
+   },
+   "said": [
+    "link dropped: @valmy-longwy",
+    "link malformed: (@valmy-longwy",
+    "link malformed: [Longwy]"
+   ]
+  },
+  {
+   "english": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "la migliore d’[Europa] (@europe).",
+   "lang": "it",
+   "looseLinks": [
+    {
+     "raw": "[Europa] (@europe)",
+     "text": "Europa",
+     "id": "@europe",
+     "whole": false,
+     "strict": false
+    }
+   ],
+   "settle": {
+    "text": "la migliore d’[Europa] (@europe).",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@europe",
+      "text": "[Europa] (@europe)"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@europe",
+      "text": "[Europa] (@europe)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "la migliore d’[Europa] (@europe).",
+    "repairs": []
+   },
+   "said": [
+    "link invented: [Europa] (@europe)"
+   ]
+  },
+  {
+   "english": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "Ils prennent [le [Metz](@metz) fort](@fort).",
+   "lang": "fr",
+   "looseLinks": [
+    {
+     "raw": "[Metz](@metz)",
+     "text": "Metz",
+     "id": "@metz",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "Ils prennent le Metz fort.",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[Metz](@metz)"
+     },
+     {
+      "kind": "removed",
+      "text": "[le Metz fort](@fort)"
+     }
+    ],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@metz",
+      "text": "[Metz](@metz)"
+     },
+     {
+      "kind": "malformed",
+      "text": "(@fort)"
+     },
+     {
+      "kind": "malformed",
+      "text": "[le   fort]"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Ils prennent le Metz fort.",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[Metz](@metz)"
+     },
+     {
+      "kind": "removed",
+      "text": "[le Metz fort](@fort)"
+     }
+    ]
+   },
+   "said": [
+    "removed invented link [Metz](@metz)",
+    "removed invented link [le Metz fort](@fort)"
+   ]
+  },
+  {
+   "english": "General [Martín Perfecto de\nCos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María\nRomero](@alamo-the-first-rush-romero) the third.",
+   "answer": "General [Martín Perfecto de\nCos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María\nRomero](@alamo-the-first-rush-romero) the third.",
+   "lang": null,
+   "looseLinks": [
+    {
+     "raw": "[Martín Perfecto de\nCos](@alamo-the-first-rush-cos)",
+     "text": "Martín Perfecto de\nCos",
+     "id": "@alamo-the-first-rush-cos",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[José María\nRomero](@alamo-the-first-rush-romero)",
+     "text": "José María\nRomero",
+     "id": "@alamo-the-first-rush-romero",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "General [Martín Perfecto de\nCos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María\nRomero](@alamo-the-first-rush-romero) the third.",
+    "repairs": [],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "General [Martín Perfecto de\nCos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María\nRomero](@alamo-the-first-rush-romero) the third.",
+    "repairs": []
+   },
+   "said": []
+  },
+  {
+   "english": "General [Martín Perfecto de\nCos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María\nRomero](@alamo-the-first-rush-romero) the third.",
+   "answer": "General [Martín Perfecto de Cos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María Romero](@alamo-the-first-rush-romero) the third.",
+   "lang": "es",
+   "looseLinks": [
+    {
+     "raw": "[Martín Perfecto de Cos](@alamo-the-first-rush-cos)",
+     "text": "Martín Perfecto de Cos",
+     "id": "@alamo-the-first-rush-cos",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[José María Romero](@alamo-the-first-rush-romero)",
+     "text": "José María Romero",
+     "id": "@alamo-the-first-rush-romero",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "General [Martín Perfecto de Cos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María Romero](@alamo-the-first-rush-romero) the third.",
+    "repairs": [],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "General [Martín Perfecto de Cos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María Romero](@alamo-the-first-rush-romero) the third.",
+    "repairs": []
+   },
+   "said": []
+  },
+  {
+   "english": "General [Martín Perfecto de\nCos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María\nRomero](@alamo-the-first-rush-romero) the third.",
+   "answer": "El general [Martín Perfecto de Cos](@alamo-the-first-rush-cos) dirige la primera columna.",
+   "lang": "es",
+   "looseLinks": [
+    {
+     "raw": "[Martín Perfecto de Cos](@alamo-the-first-rush-cos)",
+     "text": "Martín Perfecto de Cos",
+     "id": "@alamo-the-first-rush-cos",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "El general [Martín Perfecto de Cos](@alamo-the-first-rush-cos) dirige la primera columna.",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@alamo-the-first-rush-romero"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@alamo-the-first-rush-romero"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "El general [Martín Perfecto de Cos](@alamo-the-first-rush-cos) dirige la primera columna.",
+    "repairs": []
+   },
+   "said": [
+    "link dropped: @alamo-the-first-rush-romero"
+   ]
+  },
+  {
+   "english": "[a\n\nb](@x)",
+   "answer": "[a\n\nb](@x)",
+   "lang": null,
+   "looseLinks": [],
+   "settle": {
+    "text": "[a\n\nb](@x)",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "(@x)"
+     },
+     {
+      "kind": "split",
+      "text": "2 blocks for 1"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "(@x)"
+     },
+     {
+      "kind": "split",
+      "text": "2 blocks for 1"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[a\n\nb](@x)",
+    "repairs": []
+   },
+   "said": [
+    "link malformed: (@x)",
+    "block split: 2 blocks for 1"
+   ]
+  },
+  {
+   "english": "[a](@x)",
+   "answer": "[b](@x)",
+   "lang": null,
+   "looseLinks": [
+    {
+     "raw": "[b](@x)",
+     "text": "b",
+     "id": "@x",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "[b](@x)",
+    "repairs": [],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "[b](@x)",
+    "repairs": []
+   },
+   "said": []
+  },
+  {
+   "english": "[a](@x)",
+   "answer": "b",
+   "lang": null,
+   "looseLinks": [],
+   "settle": {
+    "text": "b",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@x"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@x"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "b",
+    "repairs": []
+   },
+   "said": [
+    "link dropped: @x"
+   ]
+  },
+  {
+   "english": "They took 896 captured.",
+   "answer": "Aldılar: [896 esir](@trenton-surrender-prisoners).",
+   "lang": "tr",
+   "looseLinks": [
+    {
+     "raw": "[896 esir](@trenton-surrender-prisoners)",
+     "text": "896 esir",
+     "id": "@trenton-surrender-prisoners",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "Aldılar: 896 esir.",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[896 esir](@trenton-surrender-prisoners)"
+     }
+    ],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@trenton-surrender-prisoners",
+      "text": "[896 esir](@trenton-surrender-prisoners)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Aldılar: 896 esir.",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[896 esir](@trenton-surrender-prisoners)"
+     }
+    ]
+   },
+   "said": [
+    "removed invented link [896 esir](@trenton-surrender-prisoners)"
+   ]
+  },
+  {
+   "english": "A [word](@id-1) here.",
+   "answer": "Una [palabra](＠id-1) aquí y [otra] ( @id-1 ).",
+   "lang": "es",
+   "looseLinks": [
+    {
+     "raw": "[palabra](＠id-1)",
+     "text": "palabra",
+     "id": "@id-1",
+     "whole": false,
+     "strict": false
+    },
+    {
+     "raw": "[otra] ( @id-1 )",
+     "text": "otra",
+     "id": "@id-1",
+     "whole": false,
+     "strict": false
+    }
+   ],
+   "settle": {
+    "text": "Una [palabra](＠id-1) aquí y [otra] ( @id-1 ).",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@id-1"
+     },
+     {
+      "kind": "malformed",
+      "text": "[palabra](＠id-1)"
+     },
+     {
+      "kind": "malformed",
+      "text": "[otra] ( @id-1 )"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@id-1"
+     },
+     {
+      "kind": "malformed",
+      "text": "[palabra](＠id-1)"
+     },
+     {
+      "kind": "malformed",
+      "text": "[otra] ( @id-1 )"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Una [palabra](＠id-1) aquí y [otra] ( @id-1 ).",
+    "repairs": []
+   },
+   "said": [
+    "link repeated: @id-1",
+    "link malformed: [palabra](＠id-1)",
+    "link malformed: [otra] ( @id-1 )"
+   ]
+  },
+  {
+   "english": "A [word](@id-1) here.",
+   "answer": "Mail me at a@b.c, see (@id-1) or （＠id-1）, and ] stray [.",
+   "lang": "es",
+   "looseLinks": [],
+   "settle": {
+    "text": "Mail me at a@b.c, see (@id-1) or （＠id-1）, and ] stray [.",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@id-1"
+     },
+     {
+      "kind": "malformed",
+      "text": "(@id-1)"
+     },
+     {
+      "kind": "malformed",
+      "text": "（＠id-1）"
+     },
+     {
+      "kind": "malformed",
+      "text": "]"
+     },
+     {
+      "kind": "malformed",
+      "text": "["
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@id-1"
+     },
+     {
+      "kind": "malformed",
+      "text": "(@id-1)"
+     },
+     {
+      "kind": "malformed",
+      "text": "（＠id-1）"
+     },
+     {
+      "kind": "malformed",
+      "text": "]"
+     },
+     {
+      "kind": "malformed",
+      "text": "["
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Mail me at a@b.c, see (@id-1) or （＠id-1）, and ] stray [.",
+    "repairs": []
+   },
+   "said": [
+    "link dropped: @id-1",
+    "link malformed: (@id-1)",
+    "link malformed: （＠id-1）",
+    "link malformed: ]",
+    "link malformed: ["
+   ]
+  },
+  {
+   "english": "Write to x@y.z about [it](@topic).",
+   "answer": "Schreib an x@y.z über [es](@topic) und [mehr](@y.z).",
+   "lang": "de",
+   "looseLinks": [
+    {
+     "raw": "[es](@topic)",
+     "text": "es",
+     "id": "@topic",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[mehr](@y.z)",
+     "text": "mehr",
+     "id": "@y.z",
+     "whole": true,
+     "strict": true
+    }
+   ],
+   "settle": {
+    "text": "Schreib an x@y.z über [es](@topic) und [mehr](@y.z).",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@y.z",
+      "text": "[mehr](@y.z)"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@y.z",
+      "text": "[mehr](@y.z)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "Schreib an x@y.z über [es](@topic) und [mehr](@y.z).",
+    "repairs": []
+   },
+   "said": [
+    "link invented: [mehr](@y.z)"
+   ]
+  },
+  {
+   "english": "A [word](@id-1) here.",
+   "answer": "An emoji 😀 in [the 😀 word](@id-1) and a [tab\ttext](@id-1\t).",
+   "lang": "fr",
+   "looseLinks": [
+    {
+     "raw": "[the 😀 word](@id-1)",
+     "text": "the 😀 word",
+     "id": "@id-1",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[tab\ttext](@id-1\t)",
+     "text": "tab\ttext",
+     "id": "@id-1",
+     "whole": false,
+     "strict": false
+    }
+   ],
+   "settle": {
+    "text": "An emoji 😀 in [the 😀 word](@id-1) and a [tab\ttext](@id-1\t).",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@id-1"
+     },
+     {
+      "kind": "malformed",
+      "text": "[tab\ttext](@id-1\t)"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@id-1"
+     },
+     {
+      "kind": "malformed",
+      "text": "[tab\ttext](@id-1\t)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "An emoji 😀 in [the 😀 word](@id-1) and a [tab\ttext](@id-1\t).",
+    "repairs": []
+   },
+   "said": [
+    "link repeated: @id-1",
+    "link malformed: [tab text](@id-1 )"
+   ]
+  },
+  {
+   "english": "Plain text.",
+   "answer": "[x](@a)[y](@b) [z]( @c) [w](@d e)",
+   "lang": null,
+   "looseLinks": [
+    {
+     "raw": "[x](@a)",
+     "text": "x",
+     "id": "@a",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[y](@b)",
+     "text": "y",
+     "id": "@b",
+     "whole": true,
+     "strict": true
+    },
+    {
+     "raw": "[z]( @c)",
+     "text": "z",
+     "id": "@c",
+     "whole": false,
+     "strict": false
+    },
+    {
+     "raw": "[w](@d e)",
+     "text": "w",
+     "id": "@d e",
+     "whole": false,
+     "strict": false
+    }
+   ],
+   "settle": {
+    "text": "xy [z]( @c) [w](@d e)",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[x](@a)"
+     },
+     {
+      "kind": "removed",
+      "text": "[y](@b)"
+     }
+    ],
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@c",
+      "text": "[z]( @c)"
+     },
+     {
+      "kind": "invented",
+      "id": "@d e",
+      "text": "[w](@d e)"
+     }
+    ],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@a",
+      "text": "[x](@a)"
+     },
+     {
+      "kind": "invented",
+      "id": "@b",
+      "text": "[y](@b)"
+     },
+     {
+      "kind": "invented",
+      "id": "@c",
+      "text": "[z]( @c)"
+     },
+     {
+      "kind": "invented",
+      "id": "@d e",
+      "text": "[w](@d e)"
+     }
+    ],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "xy [z]( @c) [w](@d e)",
+    "repairs": [
+     {
+      "kind": "removed",
+      "text": "[x](@a)"
+     },
+     {
+      "kind": "removed",
+      "text": "[y](@b)"
+     }
+    ]
+   },
+   "said": [
+    "link invented: [z]( @c)",
+    "link invented: [w](@d e)",
+    "removed invented link [x](@a)",
+    "removed invented link [y](@b)"
+   ]
+  },
+  {
+   "english": "Plain text.",
+   "answer": "",
+   "lang": null,
+   "looseLinks": [],
+   "settle": {
+    "text": "",
+    "repairs": [],
+    "faults": [],
+    "notes": []
+   },
+   "checkBlock": {
+    "faults": [],
+    "notes": []
+   },
+   "repairLinks": {
+    "text": "",
+    "repairs": []
+   },
+   "said": []
+  }
+ ],
+ "texts": [
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.\n\n@image a-1\n\nKellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "Tomam Longwy e [Verdun](@valmy-verdun).\n\n@image a-1\n\nA melhor da [Europa](@valmy-longwy).",
+   "lang": "pt",
+   "checkDraft": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy",
+      "block": 1
+     },
+     {
+      "kind": "invented",
+      "id": "@valmy-longwy",
+      "text": "[Europa](@valmy-longwy)",
+      "block": 3
+     }
+    ],
+    "notes": []
+   },
+   "checkPage": {
+    "faults": [],
+    "notes": [
+     {
+      "kind": "moved",
+      "id": "@valmy-longwy"
+     }
+    ]
+   }
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.\n\n@image a-1\n\nKellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "Tomam Longwy e [Verdun](@valmy-verdun).\n\n@image a-1\n\nA melhor.\n\nDa Europa.",
+   "lang": "pt",
+   "checkDraft": {
+    "faults": [
+     {
+      "kind": "split",
+      "text": "4 blocks for 3"
+     },
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     }
+    ],
+    "notes": []
+   },
+   "checkPage": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     }
+    ],
+    "notes": [
+     {
+      "kind": "blocks",
+      "text": "4 for 3"
+     }
+    ]
+   }
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.\n\nKellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "Tomam Longwy e [Verdun](@valmy-verdun).\n\nDe [Longwy](@valmy-longwy), a melhor da Europa.",
+   "lang": "pt",
+   "checkDraft": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy",
+      "block": 1
+     },
+     {
+      "kind": "invented",
+      "id": "@valmy-longwy",
+      "text": "[Longwy](@valmy-longwy)",
+      "block": 2
+     }
+    ],
+    "notes": []
+   },
+   "checkPage": {
+    "faults": [],
+    "notes": [
+     {
+      "kind": "moved",
+      "id": "@valmy-longwy"
+     }
+    ]
+   }
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.\n\nKellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "Tomam Longwy e [Verdun](@valmy-verdun).\n\nA melhor da Europa.",
+   "lang": "pt",
+   "checkDraft": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy",
+      "block": 1
+     }
+    ],
+    "notes": []
+   },
+   "checkPage": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     }
+    ],
+    "notes": []
+   }
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.\n\nKellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "Tomam [Longwy](@valmy-longwy) e [Verdun](@valmy-verdun).",
+   "lang": "pt",
+   "checkDraft": {
+    "faults": [
+     {
+      "kind": "split",
+      "text": "1 blocks for 2"
+     }
+    ],
+    "notes": []
+   },
+   "checkPage": {
+    "faults": [],
+    "notes": [
+     {
+      "kind": "blocks",
+      "text": "1 for 2"
+     }
+    ]
+   }
+  },
+  {
+   "english": "@image a-1\n\ntext",
+   "answer": "[x](@a-1)\n\ntext",
+   "lang": null,
+   "checkDraft": {
+    "faults": [
+     {
+      "kind": "malformed",
+      "text": "[x](@a-1)",
+      "block": 1
+     }
+    ],
+    "notes": []
+   },
+   "checkPage": {
+    "faults": [
+     {
+      "kind": "extra",
+      "id": "@a-1",
+      "text": "[x](@a-1)"
+     }
+    ],
+    "notes": []
+   }
+  },
+  {
+   "english": "@image a-1\n\ntext",
+   "answer": "@image a-1\n\ntexto",
+   "lang": null,
+   "checkDraft": {
+    "faults": [],
+    "notes": []
+   },
+   "checkPage": {
+    "faults": [],
+    "notes": []
+   }
+  },
+  {
+   "english": "They took 896 captured.",
+   "answer": "Aldılar: [896 esir](@trenton-surrender-prisoners).",
+   "lang": "tr",
+   "checkDraft": {
+    "faults": [
+     {
+      "kind": "invented",
+      "id": "@trenton-surrender-prisoners",
+      "text": "[896 esir](@trenton-surrender-prisoners)",
+      "block": 1
+     }
+    ],
+    "notes": []
+   },
+   "checkPage": {
+    "faults": [
+     {
+      "kind": "extra",
+      "id": "@trenton-surrender-prisoners",
+      "text": "[896 esir](@trenton-surrender-prisoners)"
+     }
+    ],
+    "notes": []
+   }
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.\n\nKellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "answer": "侵略軍は[Longwy](@valmy-longwy)を。\n\n[ヴェルダン](@valmy-verdun)を占領し",
+   "lang": "ja",
+   "checkDraft": {
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-verdun",
+      "block": 1
+     },
+     {
+      "kind": "invented",
+      "id": "@valmy-verdun",
+      "text": "[ヴェルダン](@valmy-verdun)",
+      "block": 2
+     }
+    ],
+    "notes": [
+     {
+      "kind": "latin",
+      "id": "@valmy-longwy",
+      "text": "[Longwy](@valmy-longwy)",
+      "block": 1
+     }
+    ]
+   },
+   "checkPage": {
+    "faults": [],
+    "notes": [
+     {
+      "kind": "moved",
+      "id": "@valmy-verdun"
+     },
+     {
+      "kind": "latin",
+      "id": "@valmy-longwy",
+      "text": "[Longwy](@valmy-longwy)"
+     }
+    ]
+   }
+  },
+  {
+   "english": "General [Martín Perfecto de\nCos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María\nRomero](@alamo-the-first-rush-romero) the third.\n\nFrom [Paris](@x) to Lyon and back to [Paris](@x).",
+   "answer": "General [Martín Perfecto de Cos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María Romero](@alamo-the-first-rush-romero) the third.\n \t\nFrom [Paris](@x) to Lyon and back to [Paris](@x).",
+   "lang": "es",
+   "checkDraft": {
+    "faults": [],
+    "notes": []
+   },
+   "checkPage": {
+    "faults": [],
+    "notes": []
+   }
+  },
+  {
+   "english": "From [Paris](@x) to Lyon and back to [Paris](@x).\n\nFrom [Paris](@x) to Lyon and back to [Paris](@x).",
+   "answer": "De [Paris](@x) à [Paris](@x) et [Paris](@x).\n\nRetour à [Paris](@x).",
+   "lang": "fr",
+   "checkDraft": {
+    "faults": [
+     {
+      "kind": "repeated",
+      "id": "@x",
+      "block": 1
+     },
+     {
+      "kind": "dropped",
+      "id": "@x",
+      "block": 2
+     }
+    ],
+    "notes": []
+   },
+   "checkPage": {
+    "faults": [],
+    "notes": [
+     {
+      "kind": "moved",
+      "id": "@x"
+     }
+    ]
+   }
+  }
+ ],
+ "retries": [
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "first": "Tomam Longwy e [Verdun](@valmy-verdun).",
+   "second": "Tomam [Longwy](@valmy-longwy) e [Verdun](@valmy-verdun).",
+   "language": "Portuguese",
+   "lang": "pt",
+   "note": "Your last answer broke a rule of the links. Follow it this time. The paragraph has exactly these links: [Longwy](@valmy-longwy), [Verdun](@valmy-verdun). Your answer holds each (@id) as many times as this list does, copied letter for letter, with the link text in Portuguese. No other link. No square brackets outside these links. Your answer is one paragraph with no blank line in it, and no note of your own.",
+   "kept": {
+    "text": "Tomam [Longwy](@valmy-longwy) e [Verdun](@valmy-verdun).",
+    "repairs": [],
+    "faults": [],
+    "notes": [
+     {
+      "kind": "kept"
+     }
+    ],
+    "kept": "retry"
+   }
+  },
+  {
+   "english": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "first": "Tomam Longwy e [Verdun](@valmy-verdun).",
+   "second": "Tomam [Longwy](@valmy-longwy) e Verdun.",
+   "language": "Portuguese",
+   "lang": "pt",
+   "note": "Your last answer broke a rule of the links. Follow it this time. The paragraph has exactly these links: [Longwy](@valmy-longwy), [Verdun](@valmy-verdun). Your answer holds each (@id) as many times as this list does, copied letter for letter, with the link text in Portuguese. No other link. No square brackets outside these links. Your answer is one paragraph with no blank line in it, and no note of your own.",
+   "kept": {
+    "text": "Tomam Longwy e [Verdun](@valmy-verdun).",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     }
+    ],
+    "notes": [],
+    "kept": "first"
+   }
+  },
+  {
+   "english": "They take [Longwy](@valmy-longwy). They take [Verdun](@valmy-verdun).",
+   "first": "Tomam Longwy. Tomam [Verdun](@valmy-verdun).",
+   "second": "Tomam [Longwy](@valmy-longwy) e [Verdun](@valmy-verdun).",
+   "language": "Portuguese",
+   "lang": "pt",
+   "note": "Your last answer broke a rule of the links. Follow it this time. The paragraph has exactly these links: [Longwy](@valmy-longwy), [Verdun](@valmy-verdun). Your answer holds each (@id) as many times as this list does, copied letter for letter, with the link text in Portuguese. No other link. No square brackets outside these links. Your answer is one paragraph with no blank line in it, and no note of your own.",
+   "kept": {
+    "text": "Tomam Longwy. Tomam [Verdun](@valmy-verdun).",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@valmy-longwy"
+     }
+    ],
+    "notes": [],
+    "kept": "first"
+   }
+  },
+  {
+   "english": "From [Paris](@x) to Lyon and back to [Paris](@x) [sic].",
+   "first": "x",
+   "second": "x",
+   "language": "French",
+   "lang": null,
+   "note": "Your last answer broke a rule of the links. Follow it this time. The paragraph has exactly these links: [Paris](@x), [Paris](@x). Your answer holds each (@id) as many times as this list does, copied letter for letter, with the link text in French. No other link. Your answer is one paragraph with no blank line in it, and no note of your own.",
+   "kept": {
+    "text": "x",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@x"
+     },
+     {
+      "kind": "dropped",
+      "id": "@x"
+     }
+    ],
+    "notes": [],
+    "kept": "first"
+   }
+  },
+  {
+   "english": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "first": "a\n\nb",
+   "second": "x",
+   "language": "French",
+   "lang": null,
+   "note": "Your last answer broke a rule of the links. Follow it this time. The paragraph has no link. Your answer has none. No square brackets outside these links. Your answer is one paragraph with no blank line in it, and no note of your own.",
+   "kept": {
+    "text": "a\n\nb",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "split",
+      "text": "2 blocks for 1"
+     }
+    ],
+    "notes": [],
+    "kept": "first"
+   }
+  },
+  {
+   "english": "Block two takes [Metz](@metz) at dawn after a long march in the rain.",
+   "first": "O bloco dois toma Metz ao amanhecer depois de uma longa marcha na chuva.",
+   "second": "[Metz](@metz).",
+   "language": "Portuguese",
+   "lang": null,
+   "note": "Your last answer broke a rule of the links. Follow it this time. The paragraph has exactly these links: [Metz](@metz). Your answer holds each (@id) as many times as this list does, copied letter for letter, with the link text in Portuguese. No other link. No square brackets outside these links. Your answer is one paragraph with no blank line in it, and no note of your own.",
+   "kept": {
+    "text": "O bloco dois toma Metz ao amanhecer depois de uma longa marcha na chuva.",
+    "repairs": [],
+    "faults": [
+     {
+      "kind": "dropped",
+      "id": "@metz"
+     }
+    ],
+    "notes": [],
+    "kept": "first"
+   }
+  },
+  {
+   "english": "Block two takes [Metz](@metz) at dawn after a long march in the rain.",
+   "first": "O bloco dois toma Metz ao amanhecer depois de uma longa marcha na chuva.",
+   "second": "O bloco dois toma [Metz](@metz) ao amanhecer depois de uma longa marcha.",
+   "language": "Portuguese",
+   "lang": null,
+   "note": "Your last answer broke a rule of the links. Follow it this time. The paragraph has exactly these links: [Metz](@metz). Your answer holds each (@id) as many times as this list does, copied letter for letter, with the link text in Portuguese. No other link. No square brackets outside these links. Your answer is one paragraph with no blank line in it, and no note of your own.",
+   "kept": {
+    "text": "O bloco dois toma [Metz](@metz) ao amanhecer depois de uma longa marcha.",
+    "repairs": [],
+    "faults": [],
+    "notes": [
+     {
+      "kind": "kept"
+     }
+    ],
+    "kept": "retry"
+   }
+  },
+  {
+   "english": "He took [Metz](@metz) 😀.",
+   "first": "เขายึดเมตซ์ 😀😀😀😀😀😀😀😀",
+   "second": "เขา[เมตซ์](@metz) 😀😀😀😀",
+   "language": "Thai",
+   "lang": "th",
+   "note": "Your last answer broke a rule of the links. Follow it this time. The paragraph has exactly these links: [Metz](@metz). Your answer holds each (@id) as many times as this list does, copied letter for letter, with the link text in Thai. No other link. No square brackets outside these links. Your answer is one paragraph with no blank line in it, and no note of your own.",
+   "kept": {
+    "text": "เขา[เมตซ์](@metz) 😀😀😀😀",
+    "repairs": [],
+    "faults": [],
+    "notes": [
+     {
+      "kind": "kept"
+     }
+    ],
+    "kept": "retry"
+   }
+  },
+  {
+   "english": "General [Martín Perfecto de\nCos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María\nRomero](@alamo-the-first-rush-romero) the third.",
+   "first": "El general Cos dirige.",
+   "second": "General [Martín Perfecto de Cos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María Romero](@alamo-the-first-rush-romero) the third.",
+   "language": "Spanish",
+   "lang": "es",
+   "note": "Your last answer broke a rule of the links. Follow it this time. The paragraph has exactly these links: [Martín Perfecto de Cos](@alamo-the-first-rush-cos), [José María Romero](@alamo-the-first-rush-romero). Your answer holds each (@id) as many times as this list does, copied letter for letter, with the link text in Spanish. No other link. No square brackets outside these links. Your answer is one paragraph with no blank line in it, and no note of your own.",
+   "kept": {
+    "text": "General [Martín Perfecto de Cos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María Romero](@alamo-the-first-rush-romero) the third.",
+    "repairs": [],
+    "faults": [],
+    "notes": [
+     {
+      "kind": "kept"
+     }
+    ],
+    "kept": "retry"
+   }
+  }
+ ]
+}

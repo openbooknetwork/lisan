@@ -1,0 +1,548 @@
+{
+ "sentenceFaults": [
+  {
+   "source": "One two. Three four. Five.",
+   "translated": "Um dois. Três quatro.",
+   "answer": [
+    "sentences lost: the English has 3, the translation 2: \"Um dois. Três quatro.…\""
+   ]
+  },
+  {
+   "source": "One two. Three four. Five.",
+   "translated": "Um dois. Três quatro. Cinco.",
+   "answer": []
+  },
+  {
+   "source": "One. Two.",
+   "translated": "หนึ่ง สอง",
+   "answer": []
+  },
+  {
+   "source": "One. Two! Three?",
+   "translated": "一。二！三？",
+   "answer": []
+  },
+  {
+   "source": "One. Two.",
+   "translated": "一。",
+   "answer": [
+    "sentences lost: the English has 2, the translation 1: \"一。…\""
+   ]
+  },
+  {
+   "source": "One. Two.",
+   "translated": "いち。に。",
+   "answer": []
+  },
+  {
+   "source": "He said \"Stop.\" Then he left.",
+   "translated": "Er sagte „Halt.“ Dann ging er",
+   "answer": [
+    "sentences lost: the English has 2, the translation 0: \"Er sagte „Halt.“ Dann ging er…\""
+   ]
+  },
+  {
+   "source": "Wait… what? Yes.",
+   "translated": "Warte… was?",
+   "answer": [
+    "sentences lost: the English has 3, the translation 2: \"Warte… was?…\""
+   ]
+  },
+  {
+   "source": "Take [Metz.](@metz) Then rest.",
+   "translated": "Toma [Metz.](@metz) Descansa",
+   "answer": [
+    "sentences lost: the English has 2, the translation 1: \"Toma [Metz.](@metz) Descansa…\""
+   ]
+  },
+  {
+   "source": "One. Two.",
+   "translated": "एक। दो।",
+   "answer": []
+  },
+  {
+   "source": "One. Two.",
+   "translated": "ایک۔",
+   "answer": [
+    "sentences lost: the English has 2, the translation 1: \"ایک۔…\""
+   ]
+  },
+  {
+   "source": "One. Two.",
+   "translated": "Մեկ։ Երկու։",
+   "answer": []
+  },
+  {
+   "source": "v1.2 is out. Go.",
+   "translated": "v1.2 est sorti",
+   "answer": [
+    "sentences lost: the English has 2, the translation 0: \"v1.2 est sorti…\""
+   ]
+  },
+  {
+   "source": "One. Two.",
+   "translated": "Un. Deux.",
+   "answer": []
+  },
+  {
+   "source": "One. Two. Three.",
+   "translated": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀a long line with no end mark and more than forty units",
+   "answer": [
+    "sentences lost: the English has 3, the translation 0: \"😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀a …\""
+   ]
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "Ils prennent [Longwy](@valmy-longwy) et [Verdun](@valmy-verdun) par l’[Argonne](@argonne).",
+   "answer": []
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "[布伦瑞克](@id)的军队占领[隆维](@valmy-longwy)和[凡尔登](@valmy-verdun)。",
+   "answer": []
+  },
+  {
+   "source": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "translated": "dianggap sebagai yang terbaik di [Eropa](@).",
+   "answer": []
+  },
+  {
+   "source": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "translated": "mit der [Armée du Centre](@valmy-dumouriez-77b2a3) von Metz",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"mit der [Armée du Centre](@valmy-dumouri…\""
+   ]
+  },
+  {
+   "source": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "translated": "la migliore d’[Europa](@valmy-longwy).",
+   "answer": []
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "আক্রমণকারীরা [লংউই](@valmy-longwy) এবং [ভারদুন](@valmy-verdুন) দখল করে।",
+   "answer": []
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "из [армии Конде](@valmy-longwy). Захватчики берут [Лонгви](@valmy-longwy) и [Верден](@valmy-verdun).",
+   "answer": []
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "[Армії Конде](@valmy-longwy) [Лонгві](@valmy-longwy) [Верден](@valmy-verdun) [Аргонн](@valmy-longwy)",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"[Армії Конде](@valmy-longwy) [Лонгві](@v…\""
+   ]
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "[Longwy’yi](@valmy-longwy) ve [Verdun’u](@valmy-verdun) alır. [Verdun](@valmy-verdun)’un düşüşü",
+   "answer": []
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "берут [Лонгви](@valmy-longwy) и [Верден](@valmy-verdun). Падение [Верден](@valmy-verdun)",
+   "answer": []
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "침략자들은 8월 23일 롱위를 점령하고 9월 2일 베르됭을 점령한다.",
+   "answer": []
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "আক্রমণকারীরা ২৩ আগস্ট [লংউই](@valmy-longwy) ও ২২ সেপ্টেম্বর ভার্দুনকে গ্রহণ করে",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"আক্রমণকারীরা ২৩ আগস্ট [লংউই](@valmy-long…\""
+   ]
+  },
+  {
+   "source": "From [Paris](@x) to Lyon and back to [Paris](@x).",
+   "translated": "De [Paris](@x) à Lyon et retour à Paris.",
+   "answer": []
+  },
+  {
+   "source": "From [Paris](@x) to Lyon and back to [Paris](@x).",
+   "translated": "De Paris à Lyon et retour à Paris.",
+   "answer": []
+  },
+  {
+   "source": "From [Paris](@x) to Lyon and back to [Paris](@x).",
+   "translated": "[Paris](@x), [Paris](@x), [Paris](@x).",
+   "answer": []
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "берут [Лонгви](@valmy-longwy) и [Верден](@valmy-verdun) и движутся к [Парижу] через перевалы",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"берут [Лонгви](@valmy-longwy) и [Верден]…\""
+   ]
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "[Longwy] (@valmy-longwy) と［ヴェルダン］（@valmy-verdun）",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"[Longwy] (@valmy-longwy) と［ヴェルダン］（@valmy…\""
+   ]
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "Longwy(@valmy-longwy) and [Verdun](@valmy-verdun)",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"Longwy(@valmy-longwy) and [Verdun](@valm…\""
+   ]
+  },
+  {
+   "source": "[b](@x)",
+   "translated": "[a [b](@x)",
+   "answer": []
+  },
+  {
+   "source": "[b](@x)",
+   "translated": "[](@x)",
+   "answer": []
+  },
+  {
+   "source": "A [sic] word and [b](@x).",
+   "translated": "Un mot [sic] et [b](@x).",
+   "answer": []
+  },
+  {
+   "source": "The judge of [b](@x).",
+   "translated": "[b](@x) [kadısı](#kadi).",
+   "answer": []
+  },
+  {
+   "source": "The [judge](#kadi) of [b](@x).",
+   "translated": "[b](@x) kadısı.",
+   "answer": []
+  },
+  {
+   "source": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "translated": "Kellermann marcha con el Ejército del Centro desde Metz.\n\n@image \n\nSe corrige a: \nKellermann marcha",
+   "answer": []
+  },
+  {
+   "source": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "translated": "دوموریه برنامه‌اش را رها می‌کند.  \n  \nکلرمان ارتش مرکز را از متس به راه می‌اندازد.",
+   "answer": []
+  },
+  {
+   "source": "@image valmy-vernet-751360",
+   "translated": "@image valmy-vernet-751360",
+   "answer": []
+  },
+  {
+   "source": "@image a-1",
+   "translated": "[x](@a-1)",
+   "answer": []
+  },
+  {
+   "source": "@image a-1",
+   "translated": "  @image a-1 ",
+   "answer": []
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "侵略軍は8月23日に[Longwy](@valmy-longwy)を、9月2日に[Verdun](@valmy-verdun)を占領し",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"侵略軍は8月23日に[Longwy](@valmy-longwy)を、9月2日に…\""
+   ]
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "Sie nehmen [Longwy](@valmy-longwy) und [Verdun](@valmy-verdun).",
+   "answer": []
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "[ロンウィ](@valmy-longwy)と[ヴェルダン](@valmy-verdun)",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"[ロンウィ](@valmy-longwy)と[ヴェルダン](@valmy-ver…\""
+   ]
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "[Longwy 1792](@valmy-longwy) и [Верден](@valmy-verdun)",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"[Longwy 1792](@valmy-longwy) и [Верден](…\""
+   ]
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "[1792](@valmy-longwy) и [Verdun-Верден](@valmy-verdun)",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"[1792](@valmy-longwy) и [Verdun-Верден](…\""
+   ]
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "[Longwy](@valmy-longwy), [Verdun](@valmy-verdun), [Argonne](@argonne)",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"[Longwy](@valmy-longwy), [Verdun](@valmy…\""
+   ]
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "Tomam Longwy e [Verdun](@valmy-verdun).",
+   "answer": []
+  },
+  {
+   "source": "They take [the [old] fort](@fort) at dawn.",
+   "translated": "Tomam [o forte](@fort) ao amanhecer.",
+   "answer": []
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "Ils prennent [Longwy](@valmy-longwy et puis [Verdun](@valmy-verdun).",
+   "answer": []
+  },
+  {
+   "source": "The invaders take [Longwy](@valmy-longwy) on 23 August and [Verdun](@valmy-verdun) on 2 September.",
+   "translated": "[Longwy](@valmy-longwy [Verdun](@valmy-verdun)",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"[Longwy](@valmy-longwy [Verdun](@valmy-v…\""
+   ]
+  },
+  {
+   "source": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "translated": "la migliore d’[Europa] (@europe).",
+   "answer": []
+  },
+  {
+   "source": "Kellermann marches the Army of the Centre from Metz, widely regarded as the best in Europe.",
+   "translated": "Ils prennent [le [Metz](@metz) fort](@fort).",
+   "answer": []
+  },
+  {
+   "source": "General [Martín Perfecto de\nCos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María\nRomero](@alamo-the-first-rush-romero) the third.",
+   "translated": "General [Martín Perfecto de\nCos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María\nRomero](@alamo-the-first-rush-romero) the third.",
+   "answer": []
+  },
+  {
+   "source": "General [Martín Perfecto de\nCos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María\nRomero](@alamo-the-first-rush-romero) the third.",
+   "translated": "General [Martín Perfecto de Cos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María Romero](@alamo-the-first-rush-romero) the third.",
+   "answer": []
+  },
+  {
+   "source": "General [Martín Perfecto de\nCos](@alamo-the-first-rush-cos) leads the first column, and Colonel [José María\nRomero](@alamo-the-first-rush-romero) the third.",
+   "translated": "El general [Martín Perfecto de Cos](@alamo-the-first-rush-cos) dirige la primera columna.",
+   "answer": []
+  },
+  {
+   "source": "[a\n\nb](@x)",
+   "translated": "[a\n\nb](@x)",
+   "answer": []
+  },
+  {
+   "source": "[a](@x)",
+   "translated": "[b](@x)",
+   "answer": []
+  },
+  {
+   "source": "[a](@x)",
+   "translated": "b",
+   "answer": []
+  },
+  {
+   "source": "They took 896 captured.",
+   "translated": "Aldılar: [896 esir](@trenton-surrender-prisoners).",
+   "answer": []
+  },
+  {
+   "source": "A [word](@id-1) here.",
+   "translated": "Una [palabra](＠id-1) aquí y [otra] ( @id-1 ).",
+   "answer": []
+  },
+  {
+   "source": "A [word](@id-1) here.",
+   "translated": "Mail me at a@b.c, see (@id-1) or （＠id-1）, and ] stray [.",
+   "answer": []
+  },
+  {
+   "source": "Write to x@y.z about [it](@topic).",
+   "translated": "Schreib an x@y.z über [es](@topic) und [mehr](@y.z).",
+   "answer": []
+  },
+  {
+   "source": "A [word](@id-1) here.",
+   "translated": "An emoji 😀 in [the 😀 word](@id-1) and a [tab\ttext](@id-1\t).",
+   "answer": []
+  },
+  {
+   "source": "Plain text.",
+   "translated": "[x](@a)[y](@b) [z]( @c) [w](@d e)",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"[x](@a)[y](@b) [z]( @c) [w](@d e)…\""
+   ]
+  },
+  {
+   "source": "Plain text.",
+   "translated": "",
+   "answer": [
+    "sentences lost: the English has 1, the translation 0: \"…\""
+   ]
+  }
+ ],
+ "clean": [
+  {
+   "answer": "<think>hm</think>Olá.",
+   "cleaned": "Olá."
+  },
+  {
+   "answer": "  \"Olá.\"  ",
+   "cleaned": "Olá."
+  },
+  {
+   "answer": "“Olá.”",
+   "cleaned": "Olá."
+  },
+  {
+   "answer": "«Olá.»",
+   "cleaned": "Olá."
+  },
+  {
+   "answer": "「こんにちは」",
+   "cleaned": "こんにちは"
+  },
+  {
+   "answer": "\"a\" and \"b\"",
+   "cleaned": "\"a\" and \"b\""
+  },
+  {
+   "answer": "<page>\nOlá.\n</page>",
+   "cleaned": "Olá."
+  },
+  {
+   "answer": "```\nOlá.\n```",
+   "cleaned": "Olá."
+  },
+  {
+   "answer": "```markdown\nOlá.\n\nTchau.\n```",
+   "cleaned": "Olá.\n\nTchau."
+  },
+  {
+   "answer": "<think>one\ntwo</think>\n<page>\"Olá.\"</page>",
+   "cleaned": "Olá."
+  },
+  {
+   "answer": "\"",
+   "cleaned": ""
+  },
+  {
+   "answer": "\"\"",
+   "cleaned": ""
+  },
+  {
+   "answer": "Olá. ﻿",
+   "cleaned": "Olá."
+  },
+  {
+   "answer": " Olá. ",
+   "cleaned": "Olá."
+  },
+  {
+   "answer": "```\nOlá.```",
+   "cleaned": "```\nOlá.```"
+  },
+  {
+   "answer": "Olá.",
+   "cleaned": "Olá."
+  },
+  {
+   "answer": "<think>a</think>b<think>c</think>d",
+   "cleaned": "bd"
+  },
+  {
+   "answer": "“Olá” e “tchau”",
+   "cleaned": "“Olá” e “tchau”"
+  }
+ ],
+ "chunksOf": [
+  {
+   "block": "One two. Three four. Five.",
+   "size": 12,
+   "answer": [
+    "One two.",
+    "Three four.",
+    "Five."
+   ]
+  },
+  {
+   "block": "Short.",
+   "size": 500,
+   "answer": [
+    "Short."
+   ]
+  },
+  {
+   "block": "One two! Three four? Five… Six.",
+   "size": 10,
+   "answer": [
+    "One two!",
+    "Three four?",
+    "Five… Six."
+   ]
+  },
+  {
+   "block": "A sentence that is far too long to fit. B.",
+   "size": 5,
+   "answer": [
+    "A sentence that is far too long to fit.",
+    "B."
+   ]
+  },
+  {
+   "block": "😀😀😀😀. 😀😀😀😀. 😀😀.",
+   "size": 12,
+   "answer": [
+    "😀😀😀😀.",
+    "😀😀😀😀.",
+    "😀😀."
+   ]
+  },
+  {
+   "block": "One.\nTwo. Three.",
+   "size": 6,
+   "answer": [
+    "One.",
+    "Two.",
+    "Three."
+   ]
+  },
+  {
+   "block": "",
+   "size": 3,
+   "answer": [
+    ""
+   ]
+  }
+ ],
+ "isCopied": [
+  {
+   "block": "@image a-1",
+   "answer": true
+  },
+  {
+   "block": "@image\ta",
+   "answer": true
+  },
+  {
+   "block": "@imagea",
+   "answer": false
+  },
+  {
+   "block": " @image a",
+   "answer": false
+  },
+  {
+   "block": "@image",
+   "answer": false
+  },
+  {
+   "block": "@image a",
+   "answer": true
+  }
+ ]
+}

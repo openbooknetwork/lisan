@@ -1,0 +1,5 @@
+# The record of what a model wrote and no reviewer passed yet: never in git, and scripts/no_unreviewed.py fails
+# where it is.
+# With the two stars: a pattern with a slash inside it is read from this file's folder alone.
+**/i18n/machine/
+.cache/

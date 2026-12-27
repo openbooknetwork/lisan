@@ -1,0 +1,1260 @@
+{
+ "tokensIn": [
+  {
+   "text": "abcdefgh",
+   "answer": 2
+  },
+  {
+   "text": "abcde",
+   "answer": 2
+  },
+  {
+   "text": "ağaç",
+   "answer": 3
+  },
+  {
+   "text": "",
+   "answer": 0
+  },
+  {
+   "text": "😀",
+   "answer": 2
+  },
+  {
+   "text": "a😀b木",
+   "answer": 4
+  },
+  {
+   "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "answer": 101
+  },
+  {
+   "text": "été à Paris\n",
+   "answer": 6
+  }
+ ],
+ "requests": [
+  {
+   "alias": "eurollm",
+   "input": {
+    "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "system": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+     },
+     {
+      "role": "user",
+      "content": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2
+   },
+   "ceiling": null
+  },
+  {
+   "alias": "eurollm",
+   "input": {
+    "text": "short",
+    "system": "s"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "s"
+     },
+     {
+      "role": "user",
+      "content": "short"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2
+   },
+   "ceiling": null
+  },
+  {
+   "alias": "eurollm",
+   "input": {
+    "text": "<page>\nağaç 😀 木\n</page>",
+    "system": "Rules: ağaç 😀"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "Rules: ağaç 😀"
+     },
+     {
+      "role": "user",
+      "content": "<page>\nağaç 😀 木\n</page>"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2
+   },
+   "ceiling": null
+  },
+  {
+   "alias": "eurollm",
+   "input": {
+    "text": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+    "system": ""
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": ""
+     },
+     {
+      "role": "user",
+      "content": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2
+   },
+   "ceiling": null
+  },
+  {
+   "alias": "sea-lion",
+   "input": {
+    "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "system": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+     },
+     {
+      "role": "user",
+      "content": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2
+   },
+   "ceiling": 66.9278
+  },
+  {
+   "alias": "sea-lion",
+   "input": {
+    "text": "short",
+    "system": "s"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "s"
+     },
+     {
+      "role": "user",
+      "content": "short"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2
+   },
+   "ceiling": 25.896778
+  },
+  {
+   "alias": "sea-lion",
+   "input": {
+    "text": "<page>\nağaç 😀 木\n</page>",
+    "system": "Rules: ağaç 😀"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "Rules: ağaç 😀"
+     },
+     {
+      "role": "user",
+      "content": "<page>\nağaç 😀 木\n</page>"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2
+   },
+   "ceiling": 26.375413
+  },
+  {
+   "alias": "sea-lion",
+   "input": {
+    "text": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+    "system": ""
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": ""
+     },
+     {
+      "role": "user",
+      "content": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2
+   },
+   "ceiling": 73.3096
+  },
+  {
+   "alias": "glm-flash",
+   "input": {
+    "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "system": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+     },
+     {
+      "role": "user",
+      "content": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "ceiling": 44.7368
+  },
+  {
+   "alias": "glm-flash",
+   "input": {
+    "text": "short",
+    "system": "s"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "s"
+     },
+     {
+      "role": "user",
+      "content": "short"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "ceiling": 18.629368
+  },
+  {
+   "alias": "glm-flash",
+   "input": {
+    "text": "<page>\nağaç 😀 木\n</page>",
+    "system": "Rules: ağaç 😀"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "Rules: ağaç 😀"
+     },
+     {
+      "role": "user",
+      "content": "<page>\nağaç 😀 木\n</page>"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "ceiling": 18.711868
+  },
+  {
+   "alias": "glm-flash",
+   "input": {
+    "text": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+    "system": ""
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": ""
+     },
+     {
+      "role": "user",
+      "content": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "ceiling": 45.8368
+  },
+  {
+   "alias": "llama-70b",
+   "input": {
+    "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "system": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+     },
+     {
+      "role": "user",
+      "content": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2
+   },
+   "ceiling": 251.1088
+  },
+  {
+   "alias": "llama-70b",
+   "input": {
+    "text": "short",
+    "system": "s"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "s"
+     },
+     {
+      "role": "user",
+      "content": "short"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2
+   },
+   "ceiling": 104.920088
+  },
+  {
+   "alias": "llama-70b",
+   "input": {
+    "text": "<page>\nağaç 😀 木\n</page>",
+    "system": "Rules: ağaç 😀"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "Rules: ağaç 😀"
+     },
+     {
+      "role": "user",
+      "content": "<page>\nağaç 😀 木\n</page>"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2
+   },
+   "ceiling": 105.319628
+  },
+  {
+   "alias": "llama-70b",
+   "input": {
+    "text": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+    "system": ""
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": ""
+     },
+     {
+      "role": "user",
+      "content": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2
+   },
+   "ceiling": 256.436
+  },
+  {
+   "alias": "gpt-oss-120b",
+   "input": {
+    "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "system": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+     },
+     {
+      "role": "user",
+      "content": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2,
+    "reasoning_effort": "low"
+   },
+   "ceiling": 88.182
+  },
+  {
+   "alias": "gpt-oss-120b",
+   "input": {
+    "text": "short",
+    "system": "s"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "s"
+     },
+     {
+      "role": "user",
+      "content": "short"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2,
+    "reasoning_effort": "low"
+   },
+   "ceiling": 34.97282
+  },
+  {
+   "alias": "gpt-oss-120b",
+   "input": {
+    "text": "<page>\nağaç 😀 木\n</page>",
+    "system": "Rules: ağaç 😀"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "Rules: ağaç 😀"
+     },
+     {
+      "role": "user",
+      "content": "<page>\nağaç 😀 木\n</page>"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2,
+    "reasoning_effort": "low"
+   },
+   "ceiling": 35.45009
+  },
+  {
+   "alias": "gpt-oss-120b",
+   "input": {
+    "text": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+    "system": ""
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": ""
+     },
+     {
+      "role": "user",
+      "content": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2,
+    "reasoning_effort": "low"
+   },
+   "ceiling": 94.5456
+  },
+  {
+   "alias": "mistral-small",
+   "input": {
+    "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "system": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+     },
+     {
+      "role": "user",
+      "content": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2
+   },
+   "ceiling": 66.9278
+  },
+  {
+   "alias": "mistral-small",
+   "input": {
+    "text": "short",
+    "system": "s"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "s"
+     },
+     {
+      "role": "user",
+      "content": "short"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2
+   },
+   "ceiling": 25.896778
+  },
+  {
+   "alias": "mistral-small",
+   "input": {
+    "text": "<page>\nağaç 😀 木\n</page>",
+    "system": "Rules: ağaç 😀"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "Rules: ağaç 😀"
+     },
+     {
+      "role": "user",
+      "content": "<page>\nağaç 😀 木\n</page>"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2
+   },
+   "ceiling": 26.375413
+  },
+  {
+   "alias": "mistral-small",
+   "input": {
+    "text": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+    "system": ""
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": ""
+     },
+     {
+      "role": "user",
+      "content": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2
+   },
+   "ceiling": 73.3096
+  },
+  {
+   "alias": "gemma-4",
+   "input": {
+    "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "system": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+     },
+     {
+      "role": "user",
+      "content": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "ceiling": 34.5458
+  },
+  {
+   "alias": "gemma-4",
+   "input": {
+    "text": "short",
+    "system": "s"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "s"
+     },
+     {
+      "role": "user",
+      "content": "short"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "ceiling": 13.981958
+  },
+  {
+   "alias": "gemma-4",
+   "input": {
+    "text": "<page>\nağaç 😀 木\n</page>",
+    "system": "Rules: ağaç 😀"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "Rules: ağaç 😀"
+     },
+     {
+      "role": "user",
+      "content": "<page>\nağaç 😀 木\n</page>"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "ceiling": 14.118323
+  },
+  {
+   "alias": "gemma-4",
+   "input": {
+    "text": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+    "system": ""
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": ""
+     },
+     {
+      "role": "user",
+      "content": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2,
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "ceiling": 36.364
+  },
+  {
+   "alias": "llama-4-scout",
+   "input": {
+    "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "system": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+     },
+     {
+      "role": "user",
+      "content": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2
+   },
+   "ceiling": 97.6366
+  },
+  {
+   "alias": "llama-4-scout",
+   "input": {
+    "text": "short",
+    "system": "s"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "s"
+     },
+     {
+      "role": "user",
+      "content": "short"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2
+   },
+   "ceiling": 39.612866
+  },
+  {
+   "alias": "llama-4-scout",
+   "input": {
+    "text": "<page>\nağaç 😀 木\n</page>",
+    "system": "Rules: ağaç 😀"
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "Rules: ağaç 😀"
+     },
+     {
+      "role": "user",
+      "content": "<page>\nağaç 😀 木\n</page>"
+     }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.2
+   },
+   "ceiling": 39.981041
+  },
+  {
+   "alias": "llama-4-scout",
+   "input": {
+    "text": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+    "system": ""
+   },
+   "body": {
+    "messages": [
+     {
+      "role": "system",
+      "content": ""
+     },
+     {
+      "role": "user",
+      "content": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+     }
+    ],
+    "max_tokens": 1200,
+    "temperature": 0.2
+   },
+   "ceiling": 102.5456
+  }
+ ],
+ "costOf": [
+  {
+   "usage": {
+    "input": 1000,
+    "output": 1000,
+    "neurons": 7.5
+   },
+   "answer": 7.5
+  },
+  {
+   "usage": {
+    "input": 1000,
+    "output": 1000,
+    "neurons": null
+   },
+   "answer": 36.364
+  },
+  {
+   "usage": {
+    "input": 120,
+    "output": 20,
+    "neurons": 0
+   },
+   "answer": 0
+  }
+ ],
+ "languageFor": [
+  {
+   "lang": "tr",
+   "answer": "Turkish",
+   "heading": "Turkish",
+   "latin": true
+  },
+  {
+   "lang": "ar",
+   "answer": "Arabic",
+   "heading": "Arabic",
+   "latin": false
+  },
+  {
+   "lang": "bn",
+   "answer": "Bengali",
+   "heading": "Bengali",
+   "latin": false
+  },
+  {
+   "lang": "de",
+   "answer": "German",
+   "heading": "German",
+   "latin": true
+  },
+  {
+   "lang": "es",
+   "answer": "Spanish",
+   "heading": "Spanish",
+   "latin": true
+  },
+  {
+   "lang": "fa",
+   "answer": "Persian",
+   "heading": "Persian",
+   "latin": false
+  },
+  {
+   "lang": "fr",
+   "answer": "French",
+   "heading": "French",
+   "latin": true
+  },
+  {
+   "lang": "hi",
+   "answer": "Hindi",
+   "heading": "Hindi",
+   "latin": false
+  },
+  {
+   "lang": "id",
+   "answer": "Indonesian",
+   "heading": "Indonesian",
+   "latin": true
+  },
+  {
+   "lang": "it",
+   "answer": "Italian",
+   "heading": "Italian",
+   "latin": true
+  },
+  {
+   "lang": "ja",
+   "answer": "Japanese",
+   "heading": "Japanese",
+   "latin": false
+  },
+  {
+   "lang": "ko",
+   "answer": "Korean",
+   "heading": "Korean",
+   "latin": false
+  },
+  {
+   "lang": "pl",
+   "answer": "Polish",
+   "heading": "Polish",
+   "latin": true
+  },
+  {
+   "lang": "pt",
+   "answer": "Brazilian Portuguese",
+   "heading": "Portuguese",
+   "latin": true
+  },
+  {
+   "lang": "ru",
+   "answer": "Russian",
+   "heading": "Russian",
+   "latin": false
+  },
+  {
+   "lang": "th",
+   "answer": "Thai",
+   "heading": "Thai",
+   "latin": false
+  },
+  {
+   "lang": "uk",
+   "answer": "Ukrainian",
+   "heading": "Ukrainian",
+   "latin": false
+  },
+  {
+   "lang": "ur",
+   "answer": "Urdu",
+   "heading": "Urdu",
+   "latin": false
+  },
+  {
+   "lang": "vi",
+   "answer": "Vietnamese",
+   "heading": "Vietnamese",
+   "latin": true
+  },
+  {
+   "lang": "zh-CN",
+   "answer": "Simplified Chinese",
+   "heading": "Chinese",
+   "latin": false
+  },
+  {
+   "lang": "zh-TW",
+   "answer": "Traditional Chinese",
+   "heading": "Chinese",
+   "latin": false
+  },
+  {
+   "lang": "xx",
+   "error": "no mapping for the language \"xx\": add it to scripts/translate/languages.mjs",
+   "heading": null,
+   "latin": true
+  },
+  {
+   "lang": "en",
+   "error": "no mapping for the language \"en\": add it to scripts/translate/languages.mjs",
+   "heading": null,
+   "latin": true
+  },
+  {
+   "lang": "zh",
+   "error": "no mapping for the language \"zh\": add it to scripts/translate/languages.mjs",
+   "heading": null,
+   "latin": true
+  }
+ ],
+ "resolveModel": [
+  {
+   "name": "eurollm",
+   "error": null,
+   "model": {
+    "alias": "eurollm",
+    "id": "@cf/utter-project/eurollm-9b-it",
+    "chunk": 2500,
+    "neurons": null,
+    "params": {}
+   }
+  },
+  {
+   "name": "sea-lion",
+   "error": null,
+   "model": {
+    "alias": "sea-lion",
+    "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+    "chunk": 2500,
+    "neurons": [
+     31909,
+     50455
+    ],
+    "params": {}
+   }
+  },
+  {
+   "name": "glm-flash",
+   "error": null,
+   "model": {
+    "alias": "glm-flash",
+    "id": "@cf/zai-org/glm-4.7-flash",
+    "chunk": 2500,
+    "neurons": [
+     5500,
+     36364
+    ],
+    "params": {
+     "chat_template_kwargs": {
+      "enable_thinking": false
+     }
+    }
+   }
+  },
+  {
+   "name": "llama-70b",
+   "error": null,
+   "model": {
+    "alias": "llama-70b",
+    "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "chunk": 2500,
+    "neurons": [
+     26636,
+     204818
+    ],
+    "params": {}
+   }
+  },
+  {
+   "name": "gpt-oss-120b",
+   "error": null,
+   "model": {
+    "alias": "gpt-oss-120b",
+    "id": "@cf/openai/gpt-oss-120b",
+    "chunk": 2500,
+    "neurons": [
+     31818,
+     68182
+    ],
+    "params": {
+     "reasoning_effort": "low"
+    }
+   }
+  },
+  {
+   "name": "mistral-small",
+   "error": null,
+   "model": {
+    "alias": "mistral-small",
+    "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "chunk": 2500,
+    "neurons": [
+     31909,
+     50455
+    ],
+    "params": {}
+   }
+  },
+  {
+   "name": "gemma-4",
+   "error": null,
+   "model": {
+    "alias": "gemma-4",
+    "id": "@cf/google/gemma-4-26b-a4b-it",
+    "chunk": 2500,
+    "neurons": [
+     9091,
+     27273
+    ],
+    "params": {
+     "chat_template_kwargs": {
+      "enable_thinking": false
+     }
+    }
+   }
+  },
+  {
+   "name": "llama-4-scout",
+   "error": null,
+   "model": {
+    "alias": "llama-4-scout",
+    "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "chunk": 2500,
+    "neurons": [
+     24545,
+     77273
+    ],
+    "params": {}
+   }
+  },
+  {
+   "name": "@cf/utter-project/eurollm-9b-it",
+   "error": null,
+   "model": {
+    "alias": "eurollm",
+    "id": "@cf/utter-project/eurollm-9b-it",
+    "chunk": 2500,
+    "neurons": null,
+    "params": {}
+   }
+  },
+  {
+   "name": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+   "error": null,
+   "model": {
+    "alias": "sea-lion",
+    "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+    "chunk": 2500,
+    "neurons": [
+     31909,
+     50455
+    ],
+    "params": {}
+   }
+  },
+  {
+   "name": "@cf/zai-org/glm-4.7-flash",
+   "error": null,
+   "model": {
+    "alias": "glm-flash",
+    "id": "@cf/zai-org/glm-4.7-flash",
+    "chunk": 2500,
+    "neurons": [
+     5500,
+     36364
+    ],
+    "params": {
+     "chat_template_kwargs": {
+      "enable_thinking": false
+     }
+    }
+   }
+  },
+  {
+   "name": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "error": null,
+   "model": {
+    "alias": "llama-70b",
+    "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "chunk": 2500,
+    "neurons": [
+     26636,
+     204818
+    ],
+    "params": {}
+   }
+  },
+  {
+   "name": "@cf/openai/gpt-oss-120b",
+   "error": null,
+   "model": {
+    "alias": "gpt-oss-120b",
+    "id": "@cf/openai/gpt-oss-120b",
+    "chunk": 2500,
+    "neurons": [
+     31818,
+     68182
+    ],
+    "params": {
+     "reasoning_effort": "low"
+    }
+   }
+  },
+  {
+   "name": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+   "error": null,
+   "model": {
+    "alias": "mistral-small",
+    "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "chunk": 2500,
+    "neurons": [
+     31909,
+     50455
+    ],
+    "params": {}
+   }
+  },
+  {
+   "name": "@cf/google/gemma-4-26b-a4b-it",
+   "error": null,
+   "model": {
+    "alias": "gemma-4",
+    "id": "@cf/google/gemma-4-26b-a4b-it",
+    "chunk": 2500,
+    "neurons": [
+     9091,
+     27273
+    ],
+    "params": {
+     "chat_template_kwargs": {
+      "enable_thinking": false
+     }
+    }
+   }
+  },
+  {
+   "name": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "error": null,
+   "model": {
+    "alias": "llama-4-scout",
+    "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "chunk": 2500,
+    "neurons": [
+     24545,
+     77273
+    ],
+    "params": {}
+   }
+  },
+  {
+   "name": "nope",
+   "error": "unknown model \"nope\": --list-models prints the aliases",
+   "model": null
+  },
+  {
+   "name": "@cf/new/model",
+   "error": "\"@cf/new/model\" is not in the registry: give its shape with --shape A or --shape B",
+   "model": null
+  }
+ ],
+ "num": [
+  {
+   "n": 0,
+   "answer": "0"
+  },
+  {
+   "n": 9930,
+   "answer": "9,930"
+  },
+  {
+   "n": 96.44,
+   "answer": "96.4"
+  },
+  {
+   "n": 96.45,
+   "answer": "96.5"
+  },
+  {
+   "n": 10000,
+   "answer": "10,000"
+  },
+  {
+   "n": 31566,
+   "answer": "31,566"
+  },
+  {
+   "n": 0.05,
+   "answer": "0.1"
+  },
+  {
+   "n": 0.04,
+   "answer": "0"
+  },
+  {
+   "n": 1234567.89,
+   "answer": "1,234,567.9"
+  },
+  {
+   "n": 2.25,
+   "answer": "2.3"
+  },
+  {
+   "n": 26,
+   "answer": "26"
+  }
+ ],
+ "raiseLine": [
+  {
+   "limit": 10000,
+   "answer": null
+  },
+  {
+   "limit": 500,
+   "answer": null
+  },
+  {
+   "limit": 15000,
+   "answer": "limit raised to 15,000 for this run: up to 5,000 neurons above the free allowance are paid for, about $0.06"
+  },
+  {
+   "limit": 32000,
+   "answer": "limit raised to 32,000 for this run: up to 22,000 neurons above the free allowance are paid for, about $0.24"
+  },
+  {
+   "limit": 10001,
+   "answer": "limit raised to 10,001 for this run: up to 1 neurons above the free allowance are paid for, about $0.00"
+  }
+ ]
+}
