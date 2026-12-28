@@ -39,7 +39,7 @@ The library, the Winslow tasks and gates built on it, and the template a book co
 | `book/` | the template: `workflows/translation/`, the role files, the command, the CI script |
 
 A language with no line in `ROUTES` is written by no model. No language falls back to another, or to another
-model. Today `tr` and `ja` have a line, both to `gemma-4`, each by the owner's word.
+model. Today `tr`, `ja`, `zh-CN` and `ru` have a line, all to `gemma-4`, each by the owner's word.
 
 ## The workflow
 

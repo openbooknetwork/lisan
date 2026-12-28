@@ -1,6 +1,6 @@
 [project]
 name = "lisan"
-version = "0.1.0"
+version = "0.1.1"
 description = "The translation of an Open Book Network book: a draft by a model under a daily budget, with its links checked."
 requires-python = ">=3.12"
 dependencies = [

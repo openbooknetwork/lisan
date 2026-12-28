@@ -52,7 +52,9 @@ MODELS = {model.alias: model for model in [
 # weak for the Japanese script, so its figure for `ja` proves little: the agent's review of every text is the judge.
 # `zh-CN` is here by the owner's word of 26 December 2026, for the stories of the First World War. The matrix put
 # `glm-flash` first for it by 4 points of 100, which is inside the noise of one page, at 1.7 times the neurons.
-ROUTES = {"tr": "gemma-4", "ja": "gemma-4", "zh-CN": "gemma-4"}
+# `ru` is here by the owner's word of 28 December 2026, for the stories of the First World War. The matrix put
+# `llama-4-scout` first for it by 1 point of 100, which is inside the noise of one page, at 2.6 times the neurons.
+ROUTES = {"tr": "gemma-4", "ja": "gemma-4", "zh-CN": "gemma-4", "ru": "gemma-4"}
 
 
 class NoRoute(LookupError):

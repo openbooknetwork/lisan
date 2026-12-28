@@ -50,7 +50,7 @@ def test_T5_models_and_languages_fail_loudly():
 
 def test_T5_no_language_falls_back_to_a_model():
     assert models.route("tr").alias == "gemma-4"
-    assert models.ROUTES == {"tr": "gemma-4", "ja": "gemma-4", "zh-CN": "gemma-4"}
+    assert models.ROUTES == {"tr": "gemma-4", "ja": "gemma-4", "zh-CN": "gemma-4", "ru": "gemma-4"}
     with pytest.raises(models.NoRoute, match="no model is routed for de"):
         models.route("de")
     assert "gemma-4" in models.table()
